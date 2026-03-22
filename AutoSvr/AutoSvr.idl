@@ -1,0 +1,40 @@
+// AutoSvr.idl : IDL source for AutoSvr
+//
+
+// This file will be processed by the MIDL tool to
+// produce the type library (AutoSvr.tlb) and marshalling code.
+
+import "oaidl.idl";
+import "ocidl.idl";
+
+[
+	object,
+	uuid(e3ddd357-2536-47f7-9448-867ddfc65094),
+	dual,
+	nonextensible,
+	pointer_default(unique)
+]
+interface IMath : IDispatch
+{
+	[id(1)] HRESULT Add([in] LONG op1, [in] LONG op2, [out, retval] LONG* pResult);
+	[id(2)] HRESULT Subtract([in] LONG op1, [in] LONG op2, [out, retval] LONG* pResult);
+	[id(3)] HRESULT Multiply([in] LONG op1, [in] LONG op2, [out, retval] LONG* pResult);
+	[id(4)] HRESULT Divide([in] LONG op1, [in] LONG op2, [out, retval] LONG* pResult);
+};
+[
+	uuid(2b578730-243f-4363-95f3-2092eb1a8ca6),
+	version(1.0),
+]
+library AutoSvrLib
+{
+	importlib("stdole2.tlb");
+	[
+		uuid(860c7428-54f7-4b87-b3a5-36dbf87039fd)
+	]
+	coclass MathCComponent
+	{
+		[default] interface IMath;
+	};
+};
+
+import "shobjidl.idl";

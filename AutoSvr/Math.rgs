@@ -1,0 +1,26 @@
+HKCR
+{
+	Math.MathCComponent.1 = s 'Math class'
+	{
+		CLSID = s '{860c7428-54f7-4b87-b3a5-36dbf87039fd}'
+	}
+	Math.MathCComponent = s 'Math class'
+	{		
+		CurVer = s 'Math.MathCComponent.1'
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {860c7428-54f7-4b87-b3a5-36dbf87039fd} = s 'Math class'
+		{
+			ProgID = s 'Math.MathCComponent.1'
+			VersionIndependentProgID = s 'Math.MathCComponent'
+			ForceRemove Programmable
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{2b578730-243f-4363-95f3-2092eb1a8ca6}'
+			Version = s '1.0'
+		}
+	}
+}

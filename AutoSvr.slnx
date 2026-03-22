@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AutoSvr/AutoSvr.vcxproj" />
+  <Project Path="Calc/Calc.csproj" Id="570fd798-63fd-4e69-87a7-ca3a9ef4a101" />
+  <Project Path="MathDemoD/MathDemoD.csproj" Id="902601ad-2e55-4bd1-ad54-f508ef60d88e" />
+</Solution>

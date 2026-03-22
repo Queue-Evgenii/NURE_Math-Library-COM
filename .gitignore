@@ -1,0 +1,45 @@
+# --- Visual Studio Temporary Files ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docuser
+*.opendb
+*.db
+*.ipch/
+
+# --- Build Outputs (C# & C++) ---
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+
+# --- C++ Specific ---
+*.pch
+*.idb
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.dll
+*.sdf
+*.opensdf
+*.tlog
+*.lastbuildstate
+
+# --- MSBuild/C# Specific ---
+*.VC.db
+*.VC.opendb
+*.cache
+*.log
+*.tmp
+
+# --- NuGet ---
+packages/
+*.nuget.props
+*.nuget.targets
